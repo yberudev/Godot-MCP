@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dx2bymajp4nfr"]
+
+[node name="Main" type="Node2D" unique_id=1353176694]
+
+[node name="Box" type="ColorRect" parent="." unique_id=1399436307]
+offset_left = 200.0
+offset_top = 150.0
+offset_right = 500.0
+offset_bottom = 350.0
+color = Color(0.9, 0.3, 0.2, 1)
